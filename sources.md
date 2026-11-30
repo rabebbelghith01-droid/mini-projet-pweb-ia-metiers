@@ -1,11 +1,5 @@
 # Sources et prompts
 
-## Cours utilisés
-
-- Moez Hammami, « HTML5 - 2025 », support de cours, Institut Supérieur de Gestion de Tunis (93 pages) : structure d'une page, balises structurantes (header, nav, section, article, aside, footer), listes, tableaux, images et figure, liens, formulaires, intégration de vidéos avec iframe.
-- Moez Hammami, « CSS3 - 2026 », support de cours, Institut Supérieur de Gestion de Tunis (190 pages) : sélecteurs, pseudo-classes et pseudo-éléments, propriétés de base, positions, boîtes et marges, Flexbox, media queries, animations (transform, transition, @keyframes).
-- Guide du projet : « Mini-projet Programmation Web1 2026-2027 : un site web statique sur l'impact de l'Intelligence Artificielle sur les métiers ».
-
 ## Sites consultés (liens des footers)
 
 ### Page d'accueil (index.html)
