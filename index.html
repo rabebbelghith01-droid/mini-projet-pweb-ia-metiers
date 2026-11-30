@@ -22,8 +22,8 @@
     <main>
         <section id="presentation">
             <h2>Le rôle croissant de l'IA dans le monde professionnel</h2>
-            <p>L'évolution rapide de l'Intelligence Artificielle transforme en profondeur le marché du travail. Certaines professions répétitives sont menacées de disparition, d'autres évoluent vers une collaboration entre l'humain et la machine, et de nouveaux métiers apparaissent.</p>
-            <p>Ce site présente ces trois catégories de métiers : ceux qui vont disparaître, ceux qui vont se transformer et ceux qui vont émerger grâce à l'IA. Une adaptation continue des compétences est nécessaire pour garder sa place sur le marché du travail.</p>
+            <p>L'évolution rapide de l'Intelligence Artificielle (<abbr title="Intelligence Artificielle">IA</abbr>) transforme en profondeur le marché du travail. Certaines professions répétitives sont menacées de disparition, d'autres évoluent vers une collaboration entre l'humain et la machine, et de nouveaux métiers apparaissent.</p>
+            <p>Ce site présente ces trois catégories de métiers : ceux qui vont <mark>disparaître</mark>, ceux qui vont <mark>se transformer</mark> et ceux qui vont <mark>émerger</mark> grâce à l'IA. Une adaptation continue des compétences est nécessaire pour garder sa place sur le marché du travail.</p>
             <figure>
                 <img src="images/ia-travail.jpg" alt="Trois cercles reliés par des flèches : un document qui se dissout en pixels, deux engrenages qui tournent ensemble, une pousse qui sort d'une puce électronique">
                 <figcaption>Disparition, transformation, émergence : les trois effets de l'IA sur les métiers</figcaption>
@@ -60,6 +60,43 @@
                 </tbody>
             </table>
         </section>
+
+        <section id="avis">
+            <h2>Et vous, que pensez-vous de l'IA ?</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Votre avis</legend>
+
+                    <label for="metier">Votre métier (ou celui que vous visez) :</label>
+                    <input type="text" id="metier" name="metier" placeholder="Ex. : comptable, infirmière, développeur" required>
+
+                    <label for="secteur">Votre secteur :</label>
+                    <select id="secteur" name="secteur">
+                        <option value="sante">Santé</option>
+                        <option value="informatique">Informatique</option>
+                        <option value="finance">Banque et finance</option>
+                        <option value="commerce">Commerce</option>
+                        <option value="education">Éducation</option>
+                        <option value="autre">Autre</option>
+                    </select>
+
+                    <p>Face à l'IA, vous êtes plutôt :</p>
+                    <div class="choix">
+                        <input type="radio" id="inquiet" name="ressenti" value="inquiet">
+                        <label for="inquiet">inquiet</label>
+                        <input type="radio" id="curieux" name="ressenti" value="curieux" checked>
+                        <label for="curieux">curieux</label>
+                        <input type="radio" id="confiant" name="ressenti" value="confiant">
+                        <label for="confiant">confiant</label>
+                    </div>
+
+                    <label for="message">Un commentaire :</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Votre avis sur l'IA et votre métier"></textarea>
+
+                    <input type="submit" value="Envoyer">
+                </fieldset>
+            </form>
+        </section>
     </main>
 
     <footer>
@@ -69,7 +106,12 @@
             <li><a href="https://www.mckinsey.com/featured-insights/future-of-work" target="_blank">McKinsey : l'avenir du travail</a></li>
             <li><a href="https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity" target="_blank">FMI : l'IA et l'économie mondiale</a></li>
         </ul>
+        <address>
+            Réalisé par Prénom NOM (<a href="mailto:email1@gmail.com">email1@gmail.com</a>)
+            et Prénom NOM (<a href="mailto:email2@gmail.com">email2@gmail.com</a>)
+        </address>
         <p>© 2026 - Projet Programmation Web 1</p>
     </footer>
+    <a href="#" class="haut" title="Revenir en haut de la page">↑</a>
 </body>
 </html>
