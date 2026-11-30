@@ -17,6 +17,7 @@
       <a href="#presentation">Présentation</a>
       <a href="#liste">Liste des métiers</a>
       <a href="#competences">Compétences</a>
+      <a href="#quiz">Quiz</a>
       <a href="disparition.html">Disparition</a>
       <a href="emergents.html">Émergents</a>
     </nav>
@@ -56,35 +57,53 @@
           Et si l'<abbr title="Intelligence Artificielle">IA</abbr> ne volait pas nos métiers, mais seulement nos <mark>tâches les
           plus répétitives</mark> ?
         </p>
+        <p>Passez la souris sur un métier pour découvrir la technologie responsable.</p>
         <dl>
-          <dt>Radiologue</dt>
-          <dd>
-            Son œil a désormais un allié. Des algorithmes entraînés sur des
-            millions d'images repèrent une tache minuscule sur un scanner. Le
-            radiologue, lui, garde le dernier mot : c'est lui qui pose le
-            diagnostic et qui parle au patient.
-            <strong>Technologie responsable :</strong> le machine learning
-            appliqué à l'imagerie médicale.
-          </dd>
+          <div class="carte">
+            <dt>Radiologue</dt>
+            <dd class="recto">
+              Son œil a désormais un allié. Des algorithmes entraînés
+              sur des millions d'images repèrent une tache minuscule
+              sur un scanner. Le radiologue, lui, garde le dernier mot
+              : c'est lui qui pose le diagnostic et qui parle au
+              patient.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>le machine learning appliqué à l'imagerie médicale.</span>
+            </dd>
+          </div>
 
-          <dt>Développeur web</dt>
-          <dd>
-            Il ne tape plus chaque ligne à la main. Il explique son idée à un
-            assistant de code, l'IA propose, et lui joue le rôle de chef
-            d'orchestre : il vérifie, ajuste et assemble. Ce site lui-même a été
-            construit avec l'aide d'une IA : nous avons écrit le code, elle nous
-            a guidées pas à pas. <strong>Technologie responsable :</strong> les
-            assistants de code basés sur l'IA générative.
-          </dd>
+          <div class="carte">
+            <dt>Développeur web</dt>
+            <dd class="recto">
+              Il ne tape plus chaque ligne à la main. Il explique son
+              idée à un assistant de code, l'IA propose, et lui joue
+              le rôle de chef d'orchestre : il vérifie, ajuste et
+              assemble. Ce site lui-même a été construit avec l'aide
+              d'une IA : nous avons écrit le code, elle nous a guidées
+              pas à pas.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>les assistants de code basés sur l'IA générative.</span>
+            </dd>
+          </div>
 
-          <dt>Enseignant</dt>
-          <dd>
-            Préparer dix versions d'un même exercice, adaptées au niveau de
-            chaque élève, prenait des heures. Avec l'IA, c'est fait en quelques
-            minutes. Le temps gagné, l'enseignant le rend à ses élèves :
-            écouter, expliquer, motiver.
-            <strong>Technologie responsable :</strong> l'IA générative.
-          </dd>
+          <div class="carte">
+            <dt>Enseignant</dt>
+            <dd class="recto">
+              Préparer dix versions d'un même exercice, adaptées au
+              niveau de chaque élève, prenait des heures. Avec l'IA,
+              c'est fait en quelques minutes. Le temps gagné,
+              l'enseignant le rend à ses élèves : écouter, expliquer,
+              motiver.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>l'IA générative.</span>
+            </dd>
+          </div>
         </dl>
       </section>
 
@@ -116,6 +135,41 @@
             apprendre en continu est la meilleure façon de garder sa place.
           </li>
         </ul>
+      </section>
+
+      <section id="quiz">
+        <h2>Vrai ou faux ?</h2>
+        <p>Testez vos connaissances : cliquez sur une réponse pour voir la correction.</p>
+
+        <div class="question">
+          <p class="enonce">1. Avec le machine learning, c'est l'algorithme qui pose le diagnostic à la place du radiologue.</p>
+          <input type="radio" class="vrai" id="q1-vrai" name="q1" />
+          <label for="q1-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q1-faux" name="q1" />
+          <label for="q1-faux">Faux</label>
+          <p class="reponse si-vrai erreur">✘ Pas tout à fait. La machine signale les zones suspectes, mais c'est le radiologue qui garde le dernier mot et parle au patient.</p>
+          <p class="reponse si-faux juste">✔ Bonne réponse ! La machine signale les zones suspectes, mais c'est le radiologue qui garde le dernier mot et parle au patient.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">2. Le vibe coding consiste à décrire son idée à une IA, qui propose ensuite le code.</p>
+          <input type="radio" class="vrai" id="q2-vrai" name="q2" />
+          <label for="q2-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q2-faux" name="q2" />
+          <label for="q2-faux">Faux</label>
+          <p class="reponse si-vrai juste">✔ Bonne réponse ! Le développeur ne disparaît pas : il vérifie, ajuste et assemble ce que l'IA propose.</p>
+          <p class="reponse si-faux erreur">✘ Pas tout à fait. Le développeur ne disparaît pas : il vérifie, ajuste et assemble ce que l'IA propose.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">3. Grâce à l'IA, un enseignant peut préparer plus vite des exercices adaptés à chaque élève.</p>
+          <input type="radio" class="vrai" id="q3-vrai" name="q3" />
+          <label for="q3-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q3-faux" name="q3" />
+          <label for="q3-faux">Faux</label>
+          <p class="reponse si-vrai juste">✔ Bonne réponse ! Le temps gagné, il le rend à ses élèves : écouter, expliquer, motiver.</p>
+          <p class="reponse si-faux erreur">✘ Pas tout à fait. Le temps gagné, il le rend à ses élèves : écouter, expliquer, motiver.</p>
+        </div>
       </section>
 
       <aside>

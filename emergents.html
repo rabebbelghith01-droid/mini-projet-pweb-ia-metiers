@@ -17,6 +17,7 @@
       <a href="#presentation">Présentation</a>
       <a href="#liste">Liste des métiers</a>
       <a href="#competences">Compétences</a>
+      <a href="#quiz">Quiz</a>
       <a href="disparition.html">Disparition</a>
       <a href="transformation.html">Transformation</a>
     </nav>
@@ -56,36 +57,51 @@
           Il y a dix ans, ces métiers <mark>n'existaient pas</mark>. Aujourd'hui, les
           entreprises se les arrachent.
         </p>
+        <p>Passez la souris sur un métier pour découvrir la technologie responsable.</p>
         <dl>
-          <dt>Ingénieur en prompt</dt>
-          <dd>
-            Il parle aux machines mieux que personne. Une même question, posée
-            de dix façons, donne dix réponses différentes : lui sait trouver la
-            bonne formulation pour que l'IA produise exactement ce dont
-            l'entreprise a besoin.
-            <strong>Technologie responsable :</strong> les grands modèles de
-            langage (<abbr title="Large Language Models : grands modèles de langage">LLM</abbr>) et l'IA générative.
-          </dd>
+          <div class="carte">
+            <dt>Ingénieur en prompt</dt>
+            <dd class="recto">
+              Il parle aux machines mieux que personne. Une même
+              question, posée de dix façons, donne dix réponses
+              différentes : lui sait trouver la bonne formulation pour
+              que l'IA produise exactement ce dont l'entreprise a
+              besoin.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>les grands modèles de langage (<abbr title="Large Language Models : grands modèles de langage">LLM</abbr>) et l'IA générative.</span>
+            </dd>
+          </div>
 
-          <dt>Éthicien de l'IA</dt>
-          <dd>
-            Il est la conscience de la machine. Une IA qui trie des CV peut,
-            sans le vouloir, écarter des candidats à cause de leur nom ou de
-            leur quartier. L'éthicien repère ces injustices et fixe des limites
-            avant qu'elles ne fassent du tort.
-            <strong>Technologie responsable :</strong> les systèmes d'IA qui
-            aident à prendre des décisions (recrutement, crédit, santé).
-          </dd>
+          <div class="carte">
+            <dt>Éthicien de l'IA</dt>
+            <dd class="recto">
+              Il est la conscience de la machine. Une IA qui trie des
+              CV peut, sans le vouloir, écarter des candidats à cause
+              de leur nom ou de leur quartier. L'éthicien repère ces
+              injustices et fixe des limites avant qu'elles ne fassent
+              du tort.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>les systèmes d'IA qui aident à prendre des décisions (recrutement, crédit, santé).</span>
+            </dd>
+          </div>
 
-          <dt>Auditeur d'algorithmes</dt>
-          <dd>
-            C'est l'inspecteur des algorithmes. Comme un comptable vérifie les
-            chiffres d'une entreprise, il ouvre la « boîte noire » de l'IA pour
-            contrôler qu'elle est fiable, juste et conforme à la loi.
-            <strong>Technologie responsable :</strong> l'apprentissage
-            automatique (machine learning) utilisé dans les algorithmes de
-            décision.
-          </dd>
+          <div class="carte">
+            <dt>Auditeur d'algorithmes</dt>
+            <dd class="recto">
+              C'est l'inspecteur des algorithmes. Comme un comptable
+              vérifie les chiffres d'une entreprise, il ouvre la «
+              boîte noire » de l'IA pour contrôler qu'elle est fiable,
+              juste et conforme à la loi.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>l'apprentissage automatique (machine learning) utilisé dans les algorithmes de décision.</span>
+            </dd>
+          </div>
         </dl>
       </section>
 
@@ -114,6 +130,41 @@
             que personne ne les a appris à l'école, il faut se former soi-même.
           </li>
         </ul>
+      </section>
+
+      <section id="quiz">
+        <h2>Vrai ou faux ?</h2>
+        <p>Testez vos connaissances : cliquez sur une réponse pour voir la correction.</p>
+
+        <div class="question">
+          <p class="enonce">1. Il y a dix ans, le métier d'ingénieur en prompt existait déjà dans les entreprises.</p>
+          <input type="radio" class="vrai" id="q1-vrai" name="q1" />
+          <label for="q1-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q1-faux" name="q1" />
+          <label for="q1-faux">Faux</label>
+          <p class="reponse si-vrai erreur">✘ Pas tout à fait. Ces métiers sont tout neufs : ils sont nés avec l'IA générative.</p>
+          <p class="reponse si-faux juste">✔ Bonne réponse ! Ces métiers sont tout neufs : ils sont nés avec l'IA générative.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">2. Une IA qui trie des CV peut écarter des candidats de façon injuste, sans le vouloir.</p>
+          <input type="radio" class="vrai" id="q2-vrai" name="q2" />
+          <label for="q2-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q2-faux" name="q2" />
+          <label for="q2-faux">Faux</label>
+          <p class="reponse si-vrai juste">✔ Bonne réponse ! C'est le rôle de l'éthicien de l'IA : repérer ces injustices et fixer des limites.</p>
+          <p class="reponse si-faux erreur">✘ Pas tout à fait. C'est le rôle de l'éthicien de l'IA : repérer ces injustices et fixer des limites.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">3. L'auditeur d'algorithmes vérifie qu'une IA est fiable, juste et conforme à la loi.</p>
+          <input type="radio" class="vrai" id="q3-vrai" name="q3" />
+          <label for="q3-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q3-faux" name="q3" />
+          <label for="q3-faux">Faux</label>
+          <p class="reponse si-vrai juste">✔ Bonne réponse ! Comme un comptable vérifie les chiffres d'une entreprise, il ouvre la « boîte noire » de l'IA.</p>
+          <p class="reponse si-faux erreur">✘ Pas tout à fait. Comme un comptable vérifie les chiffres d'une entreprise, il ouvre la « boîte noire » de l'IA.</p>
+        </div>
       </section>
 
       <aside>

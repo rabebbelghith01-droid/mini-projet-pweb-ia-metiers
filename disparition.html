@@ -17,6 +17,7 @@
       <a href="#presentation">Présentation</a>
       <a href="#liste">Liste des métiers</a>
       <a href="#competences">Compétences</a>
+      <a href="#quiz">Quiz</a>
       <a href="transformation.html">Transformation</a>
       <a href="emergents.html">Émergents</a>
     </nav>
@@ -56,33 +57,50 @@
           Leur point commun ? Des <mark>tâches répétitives</mark>, toujours les mêmes,
           exactement ce que l'IA fait le mieux.
         </p>
+        <p>Passez la souris sur un métier pour découvrir la technologie responsable.</p>
         <dl>
-          <dt>Opérateur de saisie de données</dt>
-          <dd>
-            Son travail consistait à transformer des papiers en données
-            numériques, ligne après ligne. Une machine fait désormais la même
-            chose des milliers de fois plus vite, et sans faute de frappe.
-            <strong>Technologie responsable :</strong> l'OCR avancé, la
-            reconnaissance de texte par IA.
-          </dd>
+          <div class="carte">
+            <dt>Opérateur de saisie de données</dt>
+            <dd class="recto">
+              Son travail consistait à transformer des papiers en
+              données numériques, ligne après ligne. Une machine fait
+              désormais la même chose des milliers de fois plus vite,
+              et sans faute de frappe.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>l'OCR avancé, la reconnaissance de texte par IA.</span>
+            </dd>
+          </div>
 
-          <dt>Agent de centre d'appels</dt>
-          <dd>
-            Répondre cent fois par jour à « Où est ma commande ? » : c'est
-            précisément le genre de question qu'une IA vocale traite sans jamais
-            s'impatienter. Seuls les cas difficiles ou délicats arrivent encore
-            jusqu'à un humain. <strong>Technologie responsable :</strong> les
-            agents virtuels vocaux basés sur l'IA générative.
-          </dd>
+          <div class="carte">
+            <dt>Agent de centre d'appels</dt>
+            <dd class="recto">
+              Répondre cent fois par jour à « Où est ma commande ? » :
+              c'est précisément le genre de question qu'une IA vocale
+              traite sans jamais s'impatienter. Seuls les cas
+              difficiles ou délicats arrivent encore jusqu'à un
+              humain.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>les agents virtuels vocaux basés sur l'IA générative.</span>
+            </dd>
+          </div>
 
-          <dt>Caissier</dt>
-          <dd>
-            Bip, bip, bip… Dans certains magasins, des caméras intelligentes
-            reconnaissent les produits que le client prend, et le paiement se
-            fait tout seul à la sortie. Plus besoin de passer en caisse.
-            <strong>Technologie responsable :</strong> la vision par ordinateur
-            et les caisses automatiques.
-          </dd>
+          <div class="carte">
+            <dt>Caissier</dt>
+            <dd class="recto">
+              Bip, bip, bip… Dans certains magasins, des caméras
+              intelligentes reconnaissent les produits que le client
+              prend, et le paiement se fait tout seul à la sortie.
+              Plus besoin de passer en caisse.
+            </dd>
+            <dd class="verso">
+              <strong>Technologie responsable</strong>
+              <span>la vision par ordinateur et les caisses automatiques.</span>
+            </dd>
+          </div>
         </dl>
       </section>
 
@@ -113,6 +131,41 @@
             courte peut suffire pour rebondir vers un métier qui recrute.
           </li>
         </ul>
+      </section>
+
+      <section id="quiz">
+        <h2>Vrai ou faux ?</h2>
+        <p>Testez vos connaissances : cliquez sur une réponse pour voir la correction.</p>
+
+        <div class="question">
+          <p class="enonce">1. L'OCR avancé est capable de lire un document scanné et d'en ranger les informations.</p>
+          <input type="radio" class="vrai" id="q1-vrai" name="q1" />
+          <label for="q1-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q1-faux" name="q1" />
+          <label for="q1-faux">Faux</label>
+          <p class="reponse si-vrai juste">✔ Bonne réponse ! C'est la reconnaissance de texte par IA : elle fait en quelques secondes le travail de l'opérateur de saisie.</p>
+          <p class="reponse si-faux erreur">✘ Pas tout à fait. C'est la reconnaissance de texte par IA : elle fait en quelques secondes le travail de l'opérateur de saisie.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">2. Un agent virtuel vocal ne peut répondre aux clients qu'aux heures de bureau.</p>
+          <input type="radio" class="vrai" id="q2-vrai" name="q2" />
+          <label for="q2-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q2-faux" name="q2" />
+          <label for="q2-faux">Faux</label>
+          <p class="reponse si-vrai erreur">✘ Pas tout à fait. Il est disponible jour et nuit, sans file d'attente : c'est justement ce qui le rend si efficace.</p>
+          <p class="reponse si-faux juste">✔ Bonne réponse ! Il est disponible jour et nuit, sans file d'attente : c'est justement ce qui le rend si efficace.</p>
+        </div>
+
+        <div class="question">
+          <p class="enonce">3. Quand un métier disparaît, toute l'expérience de celui qui l'exerçait est perdue.</p>
+          <input type="radio" class="vrai" id="q3-vrai" name="q3" />
+          <label for="q3-vrai">Vrai</label>
+          <input type="radio" class="faux" id="q3-faux" name="q3" />
+          <label for="q3-faux">Faux</label>
+          <p class="reponse si-vrai erreur">✘ Pas tout à fait. L'expérience se transforme en atout : l'ancien opérateur de saisie est le mieux placé pour contrôler le travail de la machine.</p>
+          <p class="reponse si-faux juste">✔ Bonne réponse ! L'expérience se transforme en atout : l'ancien opérateur de saisie est le mieux placé pour contrôler le travail de la machine.</p>
+        </div>
       </section>
 
       <aside>
