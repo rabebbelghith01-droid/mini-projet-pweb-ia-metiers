@@ -1,8 +1,8 @@
-Sources et prompts
 Sites consultés (liens des footers)
 Page d'accueil (index.html)
 Forum économique mondial, « The Future of Jobs Report 2025 » : https://www.weforum.org/publications/the-future-of-jobs-report-2025/ (consulté le 08/11/2026)
 OIT, « L'intelligence artificielle et le monde du travail » : https://www.ilo.org/fr/themes-et-secteurs/lintelligence-artificielle (consulté le 06/12/2026)
+FMI, « AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity » : https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity (consulté en novembre 2026)
 Métiers en voie de disparition (disparition.html)
 Jedha, « Quels métiers l'IA va-t-elle remplacer ? » : https://www.jedha.co/formation-ia/quels-metiers-l-ia-va-t-elle-remplacer (consulté en novembre 2026)
 Futura, « Les métiers les plus menacés par l'IA selon les études les plus récentes » : https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-voici-metiers-plus-menaces-intelligence-artificielle-selon-etudes-plus-recentes-w2t8-136354/ (consulté le 06/12/2026)
@@ -34,8 +34,8 @@ Prompts d'IA utilisés (Claude, Anthropic)
 30/11/2026 : « Propose-nous un thème de couleurs adapté à notre sujet. » (choix : le thème « humain et machine », violet et ambre)
 30/11/2026 : « Remplace la photo de la page d'accueil par une illustration originale aux couleurs du site. »
 30/11/2026 : « N'utilise que des notions du cours et explique-nous le CSS ligne par ligne. »
-06/12/2026 : réécriture de tout le contenu textuel des pages (nouveaux métiers, articles, compétences et questions du quiz), puis recherche de nouvelles vidéos et de nouveaux liens adaptés aux nouveaux métiers.
 30/11/2026 : « Donne-nous des idées pertinentes et originales à ajouter au projet. » (ajouts retenus : quiz « Vrai ou faux ? » en CSS, cartes qui se retournent, formulaire, abbr, mark, bouton haut de page)
+06/12/2026 : réécriture de tout le contenu textuel des pages (nouveaux métiers, articles, compétences et questions du quiz), puis recherche de nouvelles vidéos et de nouveaux liens adaptés aux nouveaux métiers.
 Outils
 Visual Studio Code (extensions demandées en cours : Live Server, Prettier, Auto Rename Tag…)
 Git et GitHub (dépôt : https://github.com/rabebbelghith01-droid/mini-projet-pweb-ia-metiers)
